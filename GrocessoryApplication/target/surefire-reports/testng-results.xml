@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-03-13T19:53:41 IST" name="Suite" finished-at="2026-03-13T19:53:53 IST" duration-ms="12402">
+    <groups>
+      <group name="smoke">
+        <method signature="LoginTest.verifyWhetherUserIsAbleToLoginWithValidCredentials()[pri:1, instance:testscript.LoginTest@4082ba93]" name="verifyWhetherUserIsAbleToLoginWithValidCredentials" class="testscript.LoginTest"/>
+      </group> <!-- smoke -->
+    </groups>
+    <test started-at="2026-03-13T19:53:41 IST" name="Test" finished-at="2026-03-13T19:53:53 IST" duration-ms="12402">
+      <class name="testscript.LoginTest">
+        <test-method is-config="true" signature="intialiseBrowser(java.lang.String)[pri:0, instance:testscript.LoginTest@4082ba93]" started-at="2026-03-13T19:53:41 IST" name="intialiseBrowser" finished-at="2026-03-13T19:53:50 IST" duration-ms="9384" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[firefox]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- intialiseBrowser -->
+        <test-method signature="verifyWhetherUserIsAbleToLoginWithValidCredentials()[pri:1, instance:testscript.LoginTest@4082ba93]" started-at="2026-03-13T19:53:50 IST" name="verifyWhetherUserIsAbleToLoginWithValidCredentials" description="user is trying to login with valid credentials" finished-at="2026-03-13T19:53:53 IST" duration-ms="2868" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyWhetherUserIsAbleToLoginWithValidCredentials -->
+        <test-method is-config="true" signature="closeBrowser(org.testng.ITestResult)[pri:0, instance:testscript.LoginTest@4082ba93]" started-at="2026-03-13T19:53:53 IST" name="closeBrowser" finished-at="2026-03-13T19:53:53 IST" duration-ms="7" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=verifyWhetherUserIsAbleToLoginWithValidCredentials status=SUCCESS method=LoginTest.verifyWhetherUserIsAbleToLoginWithValidCredentials()[pri:1, instance:testscript.LoginTest@4082ba93] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+      </class> <!-- testscript.LoginTest -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
